@@ -1,0 +1,1 @@
+Update CLAUDE.md: mark completed tasks in Implementation Status, add what was built this session under Session Log, and write the next step clearly.

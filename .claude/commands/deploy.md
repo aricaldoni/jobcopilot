@@ -1,0 +1,1 @@
+Read CLAUDE.md. Prepare deployment: verify all env vars are documented in .env.example (no real values), check CORS in main.py is restricted to Vercel domain only, verify rate limiting is keyed to user_id not IP, run import check on all routers. Output a deploy checklist with what still needs manual configuration in Vercel and Railway dashboards.

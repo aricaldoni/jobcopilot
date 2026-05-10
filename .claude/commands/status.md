@@ -1,0 +1,1 @@
+Read only CLAUDE.md. Report in 5 lines max: current P-stage, what was last completed, what comes next, any blockers. Do not read source files unless CLAUDE.md is missing.

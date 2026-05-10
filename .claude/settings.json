@@ -1,0 +1,20 @@
+{
+  "model": "claude-sonnet-4-6",
+  "env": {
+    "PYTHONPATH": "backend"
+  },
+  "ignorePatterns": [
+    ".venv/**",
+    "node_modules/**",
+    "**/__pycache__/**",
+    "migrations/versions/**"
+  ],
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-Process -Name python -ErrorAction SilentlyContinue)",
+      "PowerShell(Stop-Process -Force)",
+      "PowerShell(if \\($env:ANTHROPIC_API_KEY\\) { \"ANTHROPIC_API_KEY is set in environment\" } else { \"ANTHROPIC_API_KEY is NOT set\" })",
+      "PowerShell(\\(Get-Content \"c:\\\\Projects\\\\jobcopilot\\\\CLAUDE.md\"\\).Count)"
+    ]
+  }
+}

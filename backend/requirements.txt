@@ -1,0 +1,28 @@
+# Core
+fastapi==0.115.12
+uvicorn[standard]==0.34.2
+python-dotenv==1.1.0
+
+# Database
+sqlalchemy[asyncio]==2.0.41
+asyncpg==0.31.0
+alembic==1.15.2
+
+# Auth
+python-jose[cryptography]==3.4.0
+httpx==0.28.1
+
+# Rate limiting
+slowapi==0.1.9
+
+# Anthropic
+anthropic==0.52.0
+
+# Google APIs
+google-api-python-client==2.176.0
+google-auth==2.40.3
+google-auth-oauthlib==1.2.1
+
+# Validation
+pydantic==2.11.3
+pydantic-settings==2.9.1

@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(.venv\\\\Scripts\\\\python.exe -c \"from app.main import app; print\\('imports ok'\\)\")",
+      "PowerShell(cd c:\\\\Projects\\\\jobcopilot\\\\backend; $env:PYTHONPATH=\".\"; .\\\\.venv\\\\Scripts\\\\alembic.exe revision -m \"initial_schema\" 2>&1)",
+      "PowerShell(curl http://127.0.0.1:8000/openapi.json 2>&1)",
+      "Bash(curl -s http://127.0.0.1:8000/openapi.json)",
+      "Bash(python -c ' *)",
+      "PowerShell(Test-NetConnection -ComputerName localhost -Port 5432 -WarningAction SilentlyContinue)",
+      "PowerShell(Get-ChildItem C:\\\\Projects\\\\jobcopilot -Recurse -Depth 2 | Where-Object { $_.Name -match 'README|SETUP|start|run|dev' } | Select-Object FullName)",
+      "Bash(pg_ctl --version)",
+      "Bash(psql --version)",
+      "Bash(curl -s http://127.0.0.1:8000/)",
+      "Bash(nc -zv 127.0.0.1 5432)",
+      "Bash(curl -s --max-time 2 http://127.0.0.1:5432)",
+      "Bash(curl -s --max-time 2 telnet://127.0.0.1:5432)",
+      "Bash(python3 -c \"import socket; s=socket.socket\\(\\); s.settimeout\\(2\\); r=s.connect_ex\\(\\('127.0.0.1',5432\\)\\); print\\('Port 5432:', 'OPEN' if r==0 else 'CLOSED \\(errno='+str\\(r\\)+'\\)'\\)\")",
+      "Bash(findstr /i \"google drive sheets oauth\")",
+      "PowerShell(Start-Process powershell -ArgumentList \"-NoExit\", \"-Command\", \"cd 'C:\\\\_projectsAI\\\\jobcopilot\\\\backend'; & '.\\\\.venv\\\\Scripts\\\\Activate.ps1'; uvicorn app.main:app --reload --port 8000\" -WindowStyle Normal)",
+      "Bash(.venv/Scripts/python.exe -c ' *)",
+      "Bash(.venv/Scripts/python.exe -m alembic upgrade head)",
+      "Bash(git commit *)"
+    ]
+  }
+}
